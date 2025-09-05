@@ -32,17 +32,75 @@
     <link rel="stylesheet" href="./style.css">
   </head>
   <body>
-    <header class="flex items-center justify-between px-[85px] py-[28px] bg-[#BADEFF]/26 border-b-1 border-[#C6BDBD]">
-        <div class="flex flex-row items-center">
-            <h1 class="poppins-semibold text-[28px]">English</h1>
-            <img src="./assets/logo.png" alt="logo">
-            <h1 class="hind-siliguri-semibold text-[28px]">জানালা</h1>
-        </div>
-        <div class="buttons flex flex-row items-center gap-4">
-            <button class="btn border-[#422AD5] text-[#422AD5] poppins-semibold text-[14px] bg-[#BADEFF]/26"><i class="fa-solid fa-circle-question"></i> FAQ</button>
-            <button class="btn border-[#422AD5] text-[#422AD5] poppins-semibold text-[14px] bg-[#BADEFF]/26"><i class="fa-solid fa-book-open"></i> Learn</button>
-            <button class="btn border-[#422AD5] text-[#422AD5] poppins-semibold text-[14px] bg-[#BADEFF]/26"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+    <header>
+        <div class="navbar md:px-10 lg:px-[85px] md:py-[28px] bg-[#BADEFF]/26 border-b-1 border-[#C6BDBD]">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                </div>
+                <ul
+                    tabindex="0"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <li><a><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    <li><a><i class="fa-solid fa-book-open"></i> Learn</a></li>
+                    <li><a><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a></li>
+                    
+                </ul>
+                </div>
+                <a class="btn btn-ghost text-xl">
+                    <h1 class="poppins-semibold text-[20px] md:text-[28px]">English</h1>
+                    <img src="./assets/logo.png" alt="logo">
+                    <h1 class="hind-siliguri-semibold text-[20px] md:text-[28px]">জানালা</h1>
+                </a>
+            </div>
+            <div class="navbar-end hidden md:flex">
+                <ul class="menu menu-horizontal px-1 space-x-4">
+                <li>
+                    <button class="btn btn-outline btn-primary poppins-semibold text-[14px]">
+                        <i class="fa-solid fa-circle-question"></i> FAQ
+                    </button>
+                </li>
+                <li>
+                    <button class="btn btn-outline btn-primary poppins-semibold text-[14px]">
+                        <i class="fa-solid fa-book-open"></i> Learn
+                    </button>
+                </li>
+                <li>
+                    <button class="btn btn-outline btn-primary poppins-semibold text-[14px]">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i> Logout
+                    </button>
+                </li>
+                </ul>
+            </div>
         </div>
     </header>
+    <!-- Banner Section -->
+    <section class="flex flex-col-reverse md:flex-row items-center justify-between py-5 px-5 md:px-[75px] mx-auto">
+        <div class="content lg:flex-1 text-center md:text-left">
+            <h2 class="poppins-bold text-[32px] md:text-[48px]"><span class="text-[#00BCFF]">English</span> is Easy!!</h2>
+            <p class="hind-siliguri-medium text-[16px] md:text-[24px] mt-[24px]">
+                আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+            </p>
+            <div class="flex flex-col gap-5 mt-6 items-center md:items-start">
+                <input type="text" placeholder="Enter Your Name" class="input" />
+                <input type="password" placeholder="Enter Password" class="input" />
+                <button class="btn btn-primary max-w-[115px]">Get Started</button>
+            </div>
+        </div>
+        <div class="image lg:flex-1">
+            <img src="./assets/hero-student.png" alt="student">
+        </div>
+    </section>
+    <!-- Vocabularies Section -->
+    <section class="mt-[200px]">
+        <h2 class="poppins-bold text-[28px] md:text-[36px] text-center"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h2>
+        <div id="level-container" class="flex gap-5 flex-wrap items-center justify-center">
+            <button><i class="fa-solid fa-circle-question"></i> FAQ</button>
+        </div>
+    </section>
+
+
+    <script src="./script/index.js"></script>
   </body>
 </html>
